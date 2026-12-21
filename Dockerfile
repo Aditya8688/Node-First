@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY dist/nodejs-app.tar.gz /tmp/app.tar.gz
 
-RUN tar -xzf /tmp/app.tar.gz -C /app \
+RUN tar -xzf /tmp/app.tar.gz -C /app  \
     && npm ci --omit=dev \
     && rm /tmp/app.tar.gz
 

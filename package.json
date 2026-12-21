@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node app.js",
     "test": "jest",
-    "build": "mkdir -p dist && tar -czf dist/nodejs-app.tar.gz app.js package.json package-lock.json"
+    "build": "mkdir -p dist && tar -czf dist/nodejs-app.tar.gz public  app.js package.json package-lock.json"
   },
   "dependencies": {
     "express": "^4.21.2"
