@@ -1,4 +1,4 @@
-FROM node:18.19.1-bullseye AS build
+FROM node:18.19.1-bullseye as build
 
 WORKDIR /app
 
@@ -10,6 +10,9 @@ RUN tar -xzf /tmp/app.tar.gz -C /app  \
 
 EXPOSE 3000
 
-CMD ["npm","start"]
+FROM node:18.19.1-bullseye-slim
 
+COPY --from=build /app /app
+
+CMD ["npm","start"]
 
