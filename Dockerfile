@@ -11,6 +11,8 @@ RUN tar -xzf /tmp/app.tar.gz -C /app  \
 
 FROM node:18.19.1-bullseye-slim
 
+WORKDIR /app
+
 COPY --from=build /app /app
 
 EXPOSE 3000
