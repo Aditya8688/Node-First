@@ -14,6 +14,10 @@ app.get('/health', (req, res) => {
     });
 });
 
+app.get('/', (req, res) => {
+    res.send('Welcome to Node-First Application!');
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
