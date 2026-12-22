@@ -39,7 +39,7 @@ pipeline{
             steps{
                 sh """
                     docker rm -f node_cont-2
-                    #docker rmi -f node_img:v1.0
+                    docker rmi -f node_img:v1.2
                 
                     docker build -t node_img:v1.2 .
                 """
